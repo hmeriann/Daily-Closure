@@ -1,0 +1,57 @@
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Xcode ---
+DerivedData/
+build/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.dSYM.tar
+
+# User-specific Xcode settings
+xcuserdata/
+*.xcuserdatad/
+*.xcsettings
+
+# Xcode workspace (keep shared data, ignore user data)
+*.xcworkspace/xcuserdata
+
+# --- Swift Package Manager ---
+.build/
+Packages/
+Package.resolved
+
+# If you want to COMMIT Package.resolved for apps (recommended), comment the line above:
+# Package.resolved
+
+# --- SwiftPM Xcode integration ---
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.swiftpm/xcode/package.xcworkspace/xcuserdata
+.swiftpm/xcode/package.xcworkspace/xcshareddata/swiftpm/Package.resolved
+
+# --- Fastlane ---
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# --- Instruments / profiling ---
+*.trace
+*.instrumentation
+
+# --- Playgrounds ---
+timeline.xctimeline
+playground.xcworkspace
+
+# --- Temporary / backups ---
+*.swp
+*~ 
+
