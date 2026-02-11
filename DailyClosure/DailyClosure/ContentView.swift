@@ -11,6 +11,7 @@ import SwiftData
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var items: [Item]
+    @State private var date = Date()
 
     var body: some View {
         NavigationSplitView {
@@ -36,6 +37,19 @@ struct ContentView: View {
             }
         } detail: {
             Text("Select an item")
+        }
+        TabView {
+            Tab("Today", systemImage: "checklist") {
+                
+            }
+            Tab("Calendar", systemImage: "calendar") {
+                DatePicker(
+                        "Start Date",
+                        selection: $date,
+                        displayedComponents: [.date]
+                    )
+                    .datePickerStyle(.graphical)
+            }
         }
     }
 
